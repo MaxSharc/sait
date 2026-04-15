@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="navbar">
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="contact.html">Контакты</a>
+    <a href="cart.html">Корзина</a>
+</div>
+
+
+<div class="auth-container">
+
+    <form class="auth-form" onsubmit="register(event)">
+        <h2>Создать аккаунт</h2>
+
+        <input type="text" placeholder="Имя" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Пароль" required>
+        <input type="password" placeholder="Подтвердить пароль" required>
+
+        <button type="submit">Зарегистрироваться</button>
+
+        <p>Уже есть аккаунт? <a href="#">Войти</a></p>
+    </form>
+
+</div>
+
+<script>
+function register(e) {
+    e.preventDefault();
+    alert("Регистрация успешна ✅");
+    window.location.href = "glavnae.html";
+}
+</script>
+
+</body>
+</html>
